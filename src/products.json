@@ -1,0 +1,18 @@
+[
+  {
+    "id": "hair-stimulating-product",
+    "name": "Hair Stimulating Product",
+    "price": "$20",
+    "description": "Organic growth formula designed to stimulate hair follicles, improve density, and support scalp health.",
+    "stripeUrl": "https://buy.stripe.com/test_placeholder_stimulating_product",
+    "image": "/projects/classic_cut.png"
+  },
+  {
+    "id": "hair-pomade",
+    "name": "Premium Hair Pomade",
+    "price": "$15",
+    "description": "High-hold, matte-finish pomade perfect for classic side parts, pompadours, and textured modern styles.",
+    "stripeUrl": "https://buy.stripe.com/test_placeholder_hair_pomade",
+    "image": "/projects/premier_experience.png"
+  }
+]
